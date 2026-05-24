@@ -2,6 +2,14 @@
 
 WPF + WebView2 实现的《东方夜雀食堂》Wiki 悬浮小窗，默认加载 `https://izakaya.cc/`。
 
+## 预览
+
+![夜雀 Wiki Overlay 使用截图](docs/screenshot-main.png)
+
+## 下载
+
+在 GitHub Releases 页面下载最新的 Windows 压缩包，解压后运行 `TouhouWikiOverlay.exe`。
+
 ## 运行
 
 ```powershell
